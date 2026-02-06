@@ -1,0 +1,127 @@
+:root {
+    --White: hsl(0, 100%, 100%);
+    --Purple-100: hsl(275, 100%, 97%);
+    --Purple-400: hsl(281, 83%, 54%);
+    --Purple-600: hsl(292, 16%, 49%);
+    --Purple-950: hsl(292, 42%, 14%);
+
+
+    --ff: "Work Sans", sans-serif;
+
+    --fw-regular: 400;
+    --fw-simiBold: 600;
+    --fw-bold: 700;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button {
+    font-family: inherit;
+}
+
+.flex-row {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+body {
+    display: grid;
+    place-items: center;
+    height: 100vh;
+
+    background-image: url(assets/images/background-pattern-mobile.svg);
+    background-repeat: no-repeat;
+    background-position: top;
+    background-color: var(--Purple-100);
+
+    font-size: 1rem;
+    font-family: var(--ff);
+    font-weight: var(--fw-regular);
+}
+
+@media (min-width: 376px) {
+    body {
+        background-image: url(assets/images/background-pattern-desktop.svg);
+    }
+}
+
+.container {
+    width: min(90%, 600px);
+    padding: 1.25rem;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    background-color: var(--White);
+    border-radius: 8px;
+    color: var(--Purple-950);
+}
+
+@media (min-width: 376px) {
+    .container {
+        padding: 2rem;
+    }
+}
+
+h2 {
+    font-size: 2.25rem;
+    font-weight: var(--fw-bold);
+}
+
+.icon {
+    width: 25px;
+    
+}
+
+@media (min-width: 376px) {
+    .h2 {
+        font-size: 3.5rem; 
+    }
+    .icon {
+        width: 40px;
+    }
+}
+
+.question {
+    justify-content: space-between;
+    background: none;
+    border: none;
+    text-align: left;
+}
+
+.question:hover,
+.question:focus {
+    cursor: pointer;
+    color: var(--Purple-400);
+}   
+
+.question__text {
+    font-size: 1.125rem;
+    font-weight: var(--fw-simiBold);
+}
+
+.answer {
+    display: none;
+    font-size: 0.9375rem;
+    line-height: 1.4;
+    color: var(--Purple-600);
+}
+
+.display-block {
+    display: block;
+}
+
+hr {
+    border: 1px solid var(--Purple-100);
+}
+
